@@ -1,0 +1,16 @@
+=== Phase 3: ReLU baseline, SGD lr 0.01, no momentum ===
+epoch 1: train loss 1.5236, train acc 0.5335, val loss 0.9122, val acc 0.6582, gap -0.1247
+epoch 2: train loss 0.7743, train acc 0.7126, val loss 0.7083, val acc 0.7445, gap -0.0319
+epoch 3: train loss 0.6407, train acc 0.7759, val loss 0.6216, val acc 0.7830, gap -0.0071
+epoch 4: train loss 0.5685, train acc 0.8039, val loss 0.5672, val acc 0.7970, gap 0.0069
+epoch 5: train loss 0.5241, train acc 0.8193, val loss 0.5143, val acc 0.8199, gap -0.0006
+epoch 6: train loss 0.4959, train acc 0.8277, val loss 0.5113, val acc 0.8173, gap 0.0104
+epoch 7: train loss 0.4758, train acc 0.8338, val loss 0.4865, val acc 0.8294, gap 0.0044
+epoch 8: train loss 0.4616, train acc 0.8375, val loss 0.4952, val acc 0.8189, gap 0.0186
+epoch 9: train loss 0.4487, train acc 0.8426, val loss 0.4768, val acc 0.8334, gap 0.0092
+epoch 10: train loss 0.4391, train acc 0.8463, val loss 0.4691, val acc 0.8336, gap 0.0127
+epoch 11: train loss 0.4304, train acc 0.8490, val loss 0.4713, val acc 0.8308, gap 0.0182
+epoch 12: train loss 0.4225, train acc 0.8532, val loss 0.4847, val acc 0.8291, gap 0.0241
+epoch 13: train loss 0.4151, train acc 0.8553, val loss 0.4472, val acc 0.8429, gap 0.0124
+epoch 14: train loss 0.4092, train acc 0.8567, val loss 0.4543, val acc 0.8345, gap 0.0222
+epoch 15: train loss 0.4017, train acc 0.8592, val loss 0.4205, val acc 0.8527, gap 0.0065

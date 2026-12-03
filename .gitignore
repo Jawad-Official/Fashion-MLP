@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+
+# torchvision downloads Fashion-MNIST here on first run
+data/
